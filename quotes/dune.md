@@ -1,0 +1,4 @@
+- "May thy knife chip and shatter"
+- "A Great Mand Doesn't Seek To Lead. He's Called To It."
+- "An Animal Caought In a Trap Will Gnew Off Its Own Leg To Escape. What Will You Do?"
+- "When Is A gift Not A Gift?"
